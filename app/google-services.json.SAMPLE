@@ -1,0 +1,6 @@
+{
+  "_comment": "This is a placeholder. Download your real google-services.json from the Firebase Console (see README section 6) and place it at app/google-services.json. Do not commit real credentials.",
+  "project_info": {
+    "project_id": "your-firebase-project-id"
+  }
+}
