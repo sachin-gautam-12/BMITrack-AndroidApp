@@ -243,7 +243,4 @@ Since the brief allows "reasonable professional assumptions" where ambiguous, th
 - Firestore rules (`firestore.rules`) restrict every read/write to the authenticated user's own `users/{uid}` subtree.
 - Firebase exceptions are mapped to friendly, generic messages (`FirebaseAuthDataSource.mapAuthError`) — raw exception text is never shown to the user.
 
----
 
-**IV Innovations Private Limited – Kundli, Sonipat**
-Submission deadline: **20 August 2026, 11:59 PM**
